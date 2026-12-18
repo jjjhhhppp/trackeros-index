@@ -54,3 +54,7 @@ skipped.
 | drive_id | anbernic's google drive file id |
 | wetransfer_transfer, wetransfer_hash, wetransfer_path | anbernic's wetransfer link: transfer id, security hash, the file in it |
 | archive_item, archive_file, archive_md5 | an internet archive copy: the item, the 7z holding update.img, its md5 |
+
+## licence
+
+the index is dedicated to the public domain under CC0 1.0, see [LICENSE](LICENSE).
