@@ -55,6 +55,12 @@ skipped.
 | wetransfer_transfer, wetransfer_hash, wetransfer_path | anbernic's wetransfer link: transfer id, security hash, the file in it |
 | archive_item, archive_file, archive_md5 | an internet archive copy: the item, the 7z holding update.img, its md5 |
 
+## about
+
+a personal hobby project. it's shared as-is, with no warranty and no support. use it at your own risk:
+i'm not responsible for any damage it causes, to a device, its data or anything else. i'm not looking for
+contributions.
+
 ## licence
 
 the index is dedicated to the public domain under CC0 1.0, see [LICENSE](LICENSE).
