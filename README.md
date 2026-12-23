@@ -57,9 +57,8 @@ skipped.
 
 ## about
 
-a personal hobby project. it's shared as-is, with no warranty and no support. use it at your own risk:
-i'm not responsible for any damage it causes, to a device, its data or anything else. i'm not looking for
-contributions.
+a personal hobby project. it's shared as-is, with no warranty and no support. use it at your own risk.
+i'm not looking for contributions.
 
 ## licence
 
